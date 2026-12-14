@@ -29,23 +29,7 @@
   "sameAs":[
     "https://www.facebook.com/people/Resilient-Bloom-Concierge-Physical-Therapy/61572144508935/",
     "https://www.instagram.com/resilientbloom.pt"
-  ],
-  "potentialAction": {
-    "@type": "ReserveAction",
-    "target": {
-      "@type": "EntryPoint",
-      "urlTemplate": "https://resilientbloom.janeapp.com/",
-      "inLanguage": "en-US",
-      "actionPlatform": [
-        "http://schema.org/DesktopWebPlatform",
-        "http://schema.org/MobileWebPlatform"
-      ]
-    },
-    "result": {
-      "@type": "Reservation",
-      "name": "Book an Appointment"
-    }
-  }
+  ]
 }
 </script>
 <style>
@@ -589,6 +573,7 @@ dialog h3{margin:6px 0 8px}
 .announce button:hover{color:#fff}
 .btn-row{text-align:center;margin-top:36px}
 .tag-row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+button.btn{cursor:pointer}
 </style>
 </head>
 <body>
@@ -614,7 +599,7 @@ dialog h3{margin:6px 0 8px}
       <a href="#warning-signs">Warning Signs</a>
       <a href="#about">About</a>
       <a href="#faq">FAQ</a>
-      <a class="btn btn-r btn-sm" href="https://resilientbloom.janeapp.com/" target="_blank" rel="noopener noreferrer">Book a Free Call</a>
+      <button type="button" class="btn btn-r btn-sm" data-open="book">Book a Free Call</button>
     </div>
     <button type="button" class="ntog" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
   </div>
@@ -631,7 +616,7 @@ dialog h3{margin:6px 0 8px}
       <h1>You are resilient.<br><span class="hl">And you will bloom.</span></h1>
       <p class="lead">Expert physical therapy for cesarean recovery, delivered in your home or virtually within days of discharge. Care that starts during pregnancy and continues until you feel like yourself again postpartum.</p>
       <div class="hcta">
-        <a class="btn btn-r" href="https://resilientbloom.janeapp.com/" target="_blank" rel="noopener noreferrer">Book a Free Call</a>
+        <button type="button" class="btn btn-r" data-open="book">Book a Free Call</button>
         <a class="btn btn-o" href="#program">See How It Works</a>
       </div>
       <p class="hnote">From a pelvic PT who's been there.</p>
@@ -688,7 +673,7 @@ dialog h3{margin:6px 0 8px}
       </div>
     </div>
     <div class="btn-row">
-      <a class="btn btn-p" href="https://resilientbloom.janeapp.com/" target="_blank" rel="noopener noreferrer">Book a Free Call</a>
+      <button type="button" class="btn btn-p" data-open="book">Book a Free Call</button>
     </div>
   </div>
 </section>
@@ -728,7 +713,7 @@ dialog h3{margin:6px 0 8px}
       <p class="bnote">Rehabilitation typically ordered as part of standard post-surgical care. You were told to rest for six weeks — but nobody told you how.</p>
     </div>
     <div class="btn-row" style="grid-column:1 / -1">
-      <a class="btn btn-r" href="https://resilientbloom.janeapp.com/" target="_blank" rel="noopener noreferrer">Book a Free Call</a>
+      <button type="button" class="btn btn-r" data-open="book">Book a Free Call</button>
     </div>
   </div>
 </section>
@@ -758,7 +743,7 @@ dialog h3{margin:6px 0 8px}
       </div>
     </div>
     <div class="btn-row" style="margin-top:40px">
-      <a class="btn btn-p" href="https://resilientbloom.janeapp.com/" target="_blank" rel="noopener noreferrer">Book a Free Call</a>
+      <button type="button" class="btn btn-p" data-open="book">Book a Free Call</button>
     </div>
   </div>
 </section>
@@ -824,7 +809,7 @@ dialog h3{margin:6px 0 8px}
       </div>
     </div>
     <div class="btn-row">
-      <a class="btn btn-r" href="https://resilientbloom.janeapp.com/" target="_blank" rel="noopener noreferrer">Book a Free Call</a>
+      <button type="button" class="btn btn-r" data-open="book">Book a Free Call</button>
     </div>
   </div>
 </section>
@@ -902,7 +887,7 @@ dialog h3{margin:6px 0 8px}
 
     <p class="wdisc">This page is general education, not medical advice, and it does not replace the instructions your own surgical team gave you. When something feels wrong, trust that instinct and call. You are never being dramatic by checking.</p>
     <div class="btn-row" style="margin-top:28px">
-      <a class="btn btn-p" href="https://resilientbloom.janeapp.com/" target="_blank" rel="noopener noreferrer">Book a Free Call</a>
+      <button type="button" class="btn btn-p" data-open="book">Book a Free Call</button>
     </div>
   </div>
 </section>
@@ -927,7 +912,7 @@ dialog h3{margin:6px 0 8px}
         <span class="cred">Asheville, NC</span>
       </div>
       <div style="margin-top:26px">
-        <a class="btn btn-r" href="https://resilientbloom.janeapp.com/" target="_blank" rel="noopener noreferrer">Book a Free Call</a>
+        <button type="button" class="btn btn-r" data-open="book">Book a Free Call</button>
       </div>
     </div>
   </div>
@@ -963,7 +948,7 @@ dialog h3{margin:6px 0 8px}
       </div>
     </div>
     <div class="btn-row" style="margin-top:40px">
-      <a class="btn btn-r" href="https://resilientbloom.janeapp.com/" target="_blank" rel="noopener noreferrer">Book a Free Call</a>
+      <button type="button" class="btn btn-r" data-open="book">Book a Free Call</button>
     </div>
   </div>
 </section>
@@ -1028,7 +1013,7 @@ dialog h3{margin:6px 0 8px}
       </details>
     </div>
     <div class="btn-row">
-      <a class="btn btn-r" href="https://resilientbloom.janeapp.com/" target="_blank" rel="noopener noreferrer">Book a Free Call</a>
+      <button type="button" class="btn btn-r" data-open="book">Book a Free Call</button>
     </div>
   </div>
 </section>
@@ -1041,7 +1026,7 @@ dialog h3{margin:6px 0 8px}
     <h2>Your recovery deserves a plan.</h2>
     <p class="lead">Book a free 15-minute call. We'll talk through where you are — pregnant, scheduled, or already home — and figure out what you need.</p>
     <div class="cbtns">
-      <a class="btn btn-r" href="https://resilientbloom.janeapp.com/" target="_blank" rel="noopener noreferrer">Book a Free Call</a>
+      <button type="button" class="btn btn-r" data-open="book">Book a Free Call</button>
       <a class="btn btn-w" href="tel:+18283677064">Call or Text (828) 367-7064</a>
       <a class="btn btn-w" href="mailto:andrea@resilientbloomavl.com">Email Andrea</a>
     </div>
@@ -1090,8 +1075,20 @@ dialog h3{margin:6px 0 8px}
 </footer>
 
 <!-- ═══════════ POP-UPS ═══════════ -->
-<!-- Opened by any button with data-open="refer" -->
-<dialog class="modal-card" id="refer" aria-labelledby="refer-t">
+<!-- Opened by any button with data-open="book" -->
+<dialog class="modal-card" id="book" aria-labelledby="book-t">
+  <button type="button" class="modal-close" aria-label="Close dialog">✕</button>
+  <div class="kicker">Free 15-Minute Consultation</div>
+  <h3 id="book-t">Book Your Free Call</h3>
+  <p>Let's talk through where you are (pregnant, scheduled, or already home) and what you need. Call, text or email Andrea to set up your free call.</p>
+  <div class="mlinks">
+    <a class="btn btn-r" href="tel:+18283677064">Call (828) 367-7064</a>
+    <a class="btn btn-o" href="sms:+18283677064">Send a text</a>
+    <a class="btn btn-o" href="mailto:andrea@resilientbloomavl.com?subject=Free%2015-minute%20call">Email Andrea</a>
+  </div>
+</dialog>
+
+<!-- Opened by any button with data-open="refer" --><dialog class="modal-card" id="refer" aria-labelledby="refer-t">
   <button type="button" class="modal-close" aria-label="Close dialog">✕</button>
   <div class="kicker">Provider &amp; Birth Worker Referral</div>
   <h3 id="refer-t">Refer a Patient</h3>
@@ -1116,7 +1113,7 @@ const menu = open => {
 tog.onclick = () => menu(!nav.classList.contains('open'));
 $$('.nlinks a, .nlinks button, .brand').forEach(e => e.addEventListener('click', () => menu(false)));
 
-// Pop-up: data-open="refer"
+// Pop-ups: data-open="book" or data-open="refer"
 $$('[data-open]').forEach(b => b.addEventListener('click', () => document.getElementById(b.dataset.open).showModal()));
 $$('dialog').forEach(d => {
   d.querySelector('.modal-close').onclick = () => d.close();
