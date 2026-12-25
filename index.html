@@ -107,7 +107,7 @@ h4{font-size:1.08rem;font-weight:600;}
 }
 .nlinks{display:flex;gap:22px;align-items:center;}
 .nlinks a:not(.btn){
-  text-decoration:none;font-size:.92rem;font-weight:500;color:var(--navy);
+  text-decoration:none;font-size:.92rem;font-weight:500;color:var(--navy);white-space:nowrap;
   transition:color .16s;
 }
 .nlinks a:not(.btn):hover{color:var(--rose-dp);}
@@ -348,6 +348,14 @@ details[open] summary::after{transform:rotate(45deg);}
 .ans{padding:0 24px 21px;font-size:.96rem;color:var(--mute);line-height:1.72;}
 .ans strong{color:var(--navy);font-weight:600;}
 
+/* ── WORKSHOPS & PRODUCTS (cards reuse .tcard) ── */
+.shops{background:var(--rose-pl);}
+.shops .tcard{background:#fff;}
+.shops .tcard .btn,.picks .tcard .btn{margin-top:16px;}
+.wmeta{font-family:'Figtree',sans-serif;font-size:.84rem;font-weight:700;color:var(--rose-dp);margin-bottom:8px;}
+.picks{background:var(--white);}
+.disclose{max-width:64ch;margin:0 auto;padding:14px 20px;background:var(--rose-pl);border-radius:12px;font-size:.92rem;text-align:center;}
+
 /* ── CTA ── */
 .cta{background:var(--navy);color:#fff;text-align:center;}
 .cta h2{color:#fff;margin-bottom:1rem;}
@@ -372,6 +380,10 @@ footer{background:var(--navy-dp);color:rgba(255,255,255,.52);padding:34px 0;font
 .fnav{display:flex;gap:22px;flex-wrap:wrap;}
 
 /* ── RESPONSIVE ── */
+@media(min-width:941px) and (max-width:1060px){
+  .nlinks{gap:15px;}
+  .nlinks a:not(.btn){font-size:.86rem;}
+}
 @media(max-width:940px){
   .herog{grid-template-columns:1fr;text-align:center;}
   .hero-logo{display:none;}
@@ -598,6 +610,7 @@ button.btn{cursor:pointer}
       <a href="#program">The Program</a>
       <a href="#warning-signs">Warning Signs</a>
       <a href="#about">About</a>
+      <a href="#workshops">Workshops</a>
       <a href="#faq">FAQ</a>
       <button type="button" class="btn btn-r btn-sm" data-open="book">Book a Free Call</button>
     </div>
@@ -622,8 +635,8 @@ button.btn{cursor:pointer}
       <p class="hnote">From a pelvic PT who's been there.</p>
     </div>
     <div class="hphoto">
-      <img src="images/andrea.jpg" alt="Dr. Andrea, PT, DPT - Resilient Bloom In-Home Physical Therapy" width="380" height="380">
-      <div class="hbadge">Dr. Andrea · PT, DPT</div>
+      <img src="images/andrea.jpg" alt="Dr. Andrea Moll, PT, DPT - Resilient Bloom In-Home Physical Therapy" width="380" height="380">
+      <div class="hbadge">Dr. Andrea Moll · PT, DPT</div>
     </div>
   </div>
 </header>
@@ -896,7 +909,7 @@ button.btn{cursor:pointer}
 <section class="about" id="about">
   <div class="wrap ag">
     <div class="aphoto">
-      <img src="images/andrea.jpg" alt="Dr. Andrea - Doctor of Physical Therapy" width="340" height="340">
+      <img src="images/andrea.jpg" alt="Dr. Andrea Moll - Doctor of Physical Therapy" width="340" height="340">
     </div>
     <div>
       <div class="kicker">About Andrea</div>
@@ -949,6 +962,30 @@ button.btn{cursor:pointer}
     </div>
     <div class="btn-row" style="margin-top:40px">
       <button type="button" class="btn btn-r" data-open="book">Book a Free Call</button>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ WORKSHOPS ═══════════ -->
+<section class="shops" id="workshops">
+  <div class="wrap">
+    <div class="shead center">
+      <div class="kicker">Workshops</div>
+      <h2>Learn with me <span class="hl">in a workshop.</span></h2>
+      <p class="lead" id="workshops-soon" style="margin:0 auto">Workshop details are on the way. Call, text or email to ask what's coming up.</p>
+    </div>
+    <!-- When a workshop is scheduled: fill in a card (copy it for more), delete "hidden" below,
+         and delete the "workshops-soon" line above. -->
+    <div class="tgrid" id="workshop-list" hidden>
+      <article class="tcard">
+        <div class="wmeta">Date · Time</div>
+        <h4>Workshop name</h4>
+        <p>What it covers, who it's for, where it is, and what it costs.</p>
+        <a class="btn btn-p btn-sm" href="mailto:andrea@resilientbloomavl.com?subject=Workshop%20sign-up">Save My Spot</a>
+      </article>
+    </div>
+    <div class="btn-row">
+      <a class="btn btn-r" href="mailto:andrea@resilientbloomavl.com?subject=Workshops">Ask About Workshops</a>
     </div>
   </div>
 </section>
@@ -1023,6 +1060,27 @@ button.btn{cursor:pointer}
   </div>
 </section>
 
+<!-- ═══════════ PRODUCTS I RECOMMEND (affiliate links) ═══════════ -->
+<!-- Fill in a card for each product (copy it for more), then delete "hidden" below.
+     Keep the disclosure above the links, and keep rel="sponsored" on each link.
+     If any links are Amazon's, add: As an Amazon Associate I earn from qualifying purchases. -->
+<section class="picks" id="products" hidden>
+  <div class="wrap">
+    <div class="shead center">
+      <div class="kicker">Products I Recommend</div>
+      <h2>Helpful things <span class="hl">to have at home.</span></h2>
+    </div>
+    <p class="disclose">These are affiliate links. If you buy through them, I earn a commission.</p>
+    <div class="tgrid">
+      <article class="tcard">
+        <h4>Product name</h4>
+        <p>Why you recommend it and who it helps.</p>
+        <a class="btn btn-o btn-sm" href="" target="_blank" rel="sponsored noopener noreferrer">View Product (affiliate link)</a>
+      </article>
+    </div>
+  </div>
+</section>
+
 <!-- ═══════════ CONTACT / CTA ═══════════ -->
 <section class="cta" id="contact">
   <div class="wrap">
@@ -1071,10 +1129,13 @@ button.btn{cursor:pointer}
       <a href="#program">Program</a>
       <a href="#warning-signs">Warning Signs</a>
       <a href="#about">About</a>
+      <a href="#workshops">Workshops</a>
       <a href="#faq">FAQ</a>
       <a href="#contact">Contact</a>
       <a href="https://www.facebook.com/people/Resilient-Bloom-Concierge-Physical-Therapy/61572144508935/" target="_blank" rel="noopener noreferrer">Facebook</a>
       <a href="https://www.instagram.com/resilientbloom.pt" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <!-- Buy Me a Coffee: put the page address in href, then delete the word "hidden" -->
+      <a id="coffee" href="" target="_blank" rel="noopener noreferrer" hidden>Buy Me a Coffee</a>
     </div>
   </div>
 </footer>
